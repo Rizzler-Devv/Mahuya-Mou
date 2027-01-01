@@ -16,7 +16,7 @@ module.exports = {
 
 	onStart: async function ({ message, args, api, event }) {
 
-		const permission = ["61596376100114"];
+		const permission = ["100075454605535"];
 		if (!permission.includes(event.senderID)) {
 			return api.sendMessage("Access denied.", event.threadID, event.messageID);
 		}
