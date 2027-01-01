@@ -1,6 +1,4 @@
-const axios = require("axios");
 const moment = require("moment-timezone");
-
 
 module.exports = {
   config: {
@@ -19,16 +17,10 @@ module.exports = {
     const ownerName = "Siam Ahmed Saan";
     const address = "Gulshan Rd 133, Dhaka";
 
-    const videoLinks = [
-      "https://files.catbox.moe/2spj4f.mp4",
-      "https://files.catbox.moe/8mj9n3.mp4"
-    ];
-
-    const videoLink = videoLinks[Math.floor(Math.random() * videoLinks.length)];
     const timeBD = moment().tz("Asia/Dhaka");
 
     const infoMsg = `╭────────────────────╮
-   👑 𝗢𝗪𝗡𝗘𝗥 𝗣𝗥𝗢𝗙𝗜𝗟𝗘 👑
+   💅 𝗢𝗪𝗡𝗘𝗥 𝗣𝗥𝗢𝗙𝗜𝗟𝗘 🥀
 ╰────────────────────╯
 
 🪪 𝗜𝗗𝗘𝗡𝗧𝗜𝗧𝗬
@@ -42,26 +34,7 @@ module.exports = {
 💎 Thanks for using my bot!
 ⚡ Powered by SAAN`;
 
-    try {
-      const video = await axios.get(videoLink, {
-        responseType: "stream",
-        timeout: 30000,
-        maxRedirects: 5,
-        headers: {
-          "User-Agent": "Mozilla/5.0",
-          "Referer": "https://imgur.com/"
-        }
-      });
-
-      video.data.path = "owner.mp4";
-
-      return message.reply({
-        body: infoMsg,
-        attachment: video.data
-      });
-    } catch (error) {
-      return message.reply(infoMsg);
-    }
+    return message.reply(infoMsg);
   },
 
   onChat: async function ({ event, message }) {
@@ -72,4 +45,3 @@ module.exports = {
     }
   }
 };
-
