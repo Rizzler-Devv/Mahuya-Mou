@@ -503,7 +503,7 @@ function drawFrame(ctx, w, h, t) {
         glowStroke(ctx, t.b, 5, 25);
     }
 }
-//create by xalman 
+//create by Enyo Saan 
 function drawDivider(ctx, x1, x2, y, t) {
     const g = ctx.createLinearGradient(x1, 0, x2, 0);
     g.addColorStop(0, rgba(t.a, 0));
@@ -683,7 +683,7 @@ async function createWelcomeCard(d) {
     ctx.textBaseline = "middle";
     setFont(ctx, 22, "normal");
     ctx.fillStyle = rgba("#ffffff", 0.55);
-    ctx.fillText("Created By xalman", W / 2, 828);
+    ctx.fillText("Created By Enyo Saan", W / 2, 828);
 
     return canvas.toBuffer("image/png");
 }
@@ -752,7 +752,7 @@ async function createBotCard(d) {
     ctx.textBaseline = "middle";
     setFont(ctx, 18, "normal");
     ctx.fillStyle = rgba("#ffffff", 0.5);
-    ctx.fillText("Created By xalman", W / 2, 836);
+    ctx.fillText("Created By Enyo Saan", W / 2, 836);
 
     return canvas.toBuffer("image/png");
 }
@@ -796,7 +796,7 @@ module.exports = {
     config: {
         name: "welcome",
         version: "8.0",
-        author: "xalman",
+        author: "Inno Alt",
         category: "events"
     },
 
